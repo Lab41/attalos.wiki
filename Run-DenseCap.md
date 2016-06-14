@@ -6,7 +6,10 @@
 
 Download a pretrained DenseCap model
 
-    sh scripts/download_pretrained_model.sh
+```bash
+apt-get install wget #docker container doesn't have wget
+sh scripts/download_pretrained_model.sh
+```
 
 _This will download a zipped version of the model (about 1.1 GB) to data/models/densecap/densecap-pretrained-vgg16.t7.zip, unpack it to data/models/densecap/densecap-pretrained-vgg16.t7 (about 1.2 GB) and then delete the zipped version._
 
