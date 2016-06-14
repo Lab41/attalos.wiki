@@ -1,9 +1,8 @@
 ## Required
+
 * Install Torch - see **[CUDA Torch Docker Container](https://github.com/Lab41/attalos/wiki/CUDA-Torch-Docker-Container)** wiki page
 
 #Run [DenseCap](https://github.com/jcjohnson/densecap)
-
-## Pretrained model
 
 Download a pretrained DenseCap model
 
@@ -11,13 +10,7 @@ Download a pretrained DenseCap model
 
 _This will download a zipped version of the model (about 1.1 GB) to data/models/densecap/densecap-pretrained-vgg16.t7.zip, unpack it to data/models/densecap/densecap-pretrained-vgg16.t7 (about 1.2 GB) and then delete the zipped version._
 
-## Running on new images
-
-Run the model on new images
-
-    run_model.lua 
-
-Run the pretrained model on the provided `elephant.jpg` image
+Run the model on the provided `elephant.jpg` image
 
 ```bash
 th run_model.lua -input_image imgs/elephant.jpg
