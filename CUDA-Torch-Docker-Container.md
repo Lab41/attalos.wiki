@@ -17,3 +17,5 @@ Open a Jupyter/iTorch notebook _e.g. on 'localhost:8888'_
 
     nvidia-docker run -it -p 8888:8888 kaixhin/cuda-torch
     jupyter notebook --ip="0.0.0.0" --no-browser
+
+_Assuming that worked, you can now do things like **[run DenseCap](https://github.com/Lab41/attalos/wiki/Run-DenseCap)**_
