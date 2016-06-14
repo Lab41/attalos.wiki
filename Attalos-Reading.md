@@ -10,7 +10,8 @@
 * Unifying Visual-Semantic Embeddings with Multimodal Neural Language Models: https://arxiv.org/abs/1411.2539 (Encoder-Decoder)
 * DeViSE: A Deep Visual-Semantic Embeedding Model: https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41473.pdf
 
-##Scene Graphs
+##Localization
+* DenseCap: Fully Convolutional Localization Networks for Dense Captioning [arXiv](http://arxiv.org/abs/1511.07571) | [code](https://github.com/jcjohnson/densecap) | [about](http://cs.stanford.edu/people/karpathy/densecap/)
 * Image Retrieval using Scene Graphs: http://hci.stanford.edu/publications/2015/scenegraphs/JohnsonCVPR2015.pdf (no code)
 * Generating Semantically Precise Scene Graphs from Textual Descriptions for Improved Image Retrieval: http://nlp.stanford.edu/pubs/schuster-krishna-chang-feifei-manning-vl15.pdf
 * Scene graph parser code: http://nlp.stanford.edu/software/scenegraphparser.shtml
