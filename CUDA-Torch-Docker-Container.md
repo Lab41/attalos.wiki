@@ -21,7 +21,7 @@ Use cuda-torch container
 
     nvidia-docker run -it kaixhin/cuda-torch
 
-Open a Jupyter/iTorch notebook (e.g. on 'localhost:8888')
+Open a Jupyter/iTorch notebook _e.g. on 'localhost:8888'_
 
     nvidia-docker run -it -p 8888:8888 kaixhin/cuda-torch
     jupyter notebook --ip="0.0.0.0" --no-browser
