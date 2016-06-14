@@ -19,7 +19,7 @@ Get
 
 Use cuda-torch container
 
-    nvidia-docker run -it kaixhin/cuda-torch.
+    nvidia-docker run -it kaixhin/cuda-torch
 
 Open a Jupyter/iTorch notebook (e.g. on 'localhost:8888'):
 
