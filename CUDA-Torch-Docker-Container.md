@@ -11,11 +11,9 @@ Test nvidia-smi
 
 ## [Get/use cuda-torch container](https://hub.docker.com/r/kaixhin/cuda-torch/) 
 
-    nvidia-docker run -it kaixhin/cuda-torch
-
-Open a Jupyter/iTorch notebook _e.g. on 'localhost:8888'_
-
-    nvidia-docker run -it -p 8888:8888 kaixhin/cuda-torch
-    jupyter notebook --ip="0.0.0.0" --no-browser
+```bash
+nvidia-docker run -it -v ~/:/work -p 8888:8888 kaixhin/cuda-torch #mounts a volume
+jupyter notebook --ip="0.0.0.0" --no-browser #opens a Jupyter/iTorch notebook e.g. on 'localhost:8888'
+```
 
 _Assuming that worked, you can now do things like **[run DenseCap](https://github.com/Lab41/attalos/wiki/Run-DenseCap)**_
