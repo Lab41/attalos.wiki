@@ -1,5 +1,4 @@
-## Install NVIDIA Docker 
-[https://github.com/NVIDIA/nvidia-docker]
+## [Install NVIDIA Docker](https://github.com/NVIDIA/nvidia-docker) 
 
 Install nvidia-docker and nvidia-docker-plugin
 
@@ -10,8 +9,7 @@ Test nvidia-smi
 
     nvidia-docker run --rm nvidia/cuda nvidia-dmi
 
-## Get/use cuda-torch container 
-[https://hub.docker.com/r/kaixhin/cuda-torch/]
+## [Get/use cuda-torch container](https://hub.docker.com/r/kaixhin/cuda-torch/) 
 
 Get
 
