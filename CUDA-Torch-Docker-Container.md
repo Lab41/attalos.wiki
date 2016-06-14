@@ -17,7 +17,7 @@ Get
 
     docker pull kaixhin/cuda-torch
 
-Use cuda-torch container
+Use
 
     nvidia-docker run -it kaixhin/cuda-torch
 
