@@ -11,12 +11,6 @@ Test nvidia-smi
 
 ## [Get/use cuda-torch container](https://hub.docker.com/r/kaixhin/cuda-torch/) 
 
-Get
-
-    docker pull kaixhin/cuda-torch
-
-Use
-
     nvidia-docker run -it kaixhin/cuda-torch
 
 Open a Jupyter/iTorch notebook _e.g. on 'localhost:8888'_
