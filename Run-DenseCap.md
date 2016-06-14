@@ -7,7 +7,7 @@
 Download a pretrained DenseCap model
 
 ```bash
-apt-get install wget #docker container doesn't have wget
+apt-get install wget #cuda-torch container doesn't have wget
 sh scripts/download_pretrained_model.sh
 ```
 
