@@ -4,6 +4,12 @@
 
 #Run [DenseCap](https://github.com/jcjohnson/densecap)
 
+Download DenseCap
+
+```bash
+git clone https://github.com/jcjohnson/densecap.git
+```
+
 Download a pretrained DenseCap model
 
 ```bash
