@@ -14,7 +14,7 @@ Test nvidia-smi
 ```bash
 nvidia-docker run -it -v ~/:/work -p 8888:8888 kaixhin/cuda-torch #mounts a volume
 
-#install some additional dependencies
+#install some additional dependencies for DenseCap
 luarocks install https://raw.githubusercontent.com/qassemoquab/stnbhwd/master/stnbhwd-scm-1.rockspec
 luarocks install https://raw.githubusercontent.com/jcjohnson/torch-rnn/master/torch-rnn-scm-1.rockspec
 ```
