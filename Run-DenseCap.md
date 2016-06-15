@@ -10,12 +10,12 @@ Download DenseCap
 git clone https://github.com/jcjohnson/densecap.git
 ```
 
-Download a pretrained DenseCap model
+Download a pretrained model (Note: kaixhin/cuda-torch container doesn't have `wget` so may need to run `apt-get install wget`)
 
 ```bash
-apt-get install wget #kaixhin/cuda-torch container doesn't have wget
 sh scripts/download_pretrained_model.sh
 ```
+
 
 Run the model on the provided `elephant.jpg` image
 
