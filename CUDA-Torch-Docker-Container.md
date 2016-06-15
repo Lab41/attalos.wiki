@@ -14,12 +14,19 @@ Test nvidia-smi
 ```bash
 nvidia-docker run -it -v ~/:/work -p 8888:8888 kaixhin/cuda-torch #mounts a volume
 
-#-OR-
-
-#better yet, use mikel/cuda-torch:v2 which includes wget, lua modules: son and torch-rnn
+#install some additional dependencies
+luarocks install https://raw.githubusercontent.com/qassemoquab/stnbhwd/master/stnbhwd-scm-1.rockspec
+luarocks install https://raw.githubusercontent.com/jcjohnson/torch-rnn/master/torch-rnn-scm-1.rockspec
+```
+-OR-
+```bash
+#better yet, use mikel/cuda-torch:v2 which includes wget, lua modules: stn and torch-rnn
 nvidia-docker run -it -v ~/:/work -p 8888:8888 mikel/cuda-torch:v2 
+```
+Open a Jupyter/iTorch notebook
 
-jupyter notebook --ip="0.0.0.0" --no-browser #opens a Jupyter/iTorch notebook e.g. on 'localhost:8888'
+```bash
+jupyter notebook --ip="0.0.0.0" --no-browser #this would open on 'localhost:8888'
 ```
 
 _Assuming that worked, you can now do things like **[run DenseCap](https://github.com/Lab41/attalos/wiki/Run-DenseCap)**_
