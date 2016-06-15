@@ -13,6 +13,12 @@ Test nvidia-smi
 
 ```bash
 nvidia-docker run -it -v ~/:/work -p 8888:8888 kaixhin/cuda-torch #mounts a volume
+
+#-OR-
+
+#better yet, use mikel/cuda-torch:v2 which includes wget, lua modules: son and torch-rnn
+nvidia-docker run -it -v ~/:/work -p 8888:8888 mikel/cuda-torch:v2 
+
 jupyter notebook --ip="0.0.0.0" --no-browser #opens a Jupyter/iTorch notebook e.g. on 'localhost:8888'
 ```
 
