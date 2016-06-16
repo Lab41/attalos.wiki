@@ -20,7 +20,7 @@ luarocks install https://raw.githubusercontent.com/jcjohnson/torch-rnn/master/to
 ```
 -OR-
 ```bash
-#better yet, use mikel/cuda-torch:v2 which includes wget, lua modules: stn and torch-rnn
+#better yet, use mikel/cuda-torch:v2 (on alienware) which includes wget, lua modules: stn and torch-rnn
 nvidia-docker run -it -v ~/:/work -p 8888:8888 mikel/cuda-torch:v2 
 ```
 Open a Jupyter/iTorch notebook
