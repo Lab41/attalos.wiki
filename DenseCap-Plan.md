@@ -2,7 +2,8 @@
 _*Can replace DenseCap w/ another approach and follow similar steps_
 
 * Ensure we can run stable versions of DenseCap in CPU and GPU mode
-* run in [zerobrane studio](http://zerobrane.com) for debugging
+* run in [zerobrane studio](http://zerobrane.com) for debugging | _note: had to add_  `export LUA_PATH="/usr/local/share/lua/5.2/;/usr/local/lib/"` _to_ `~/.bashrc` _file so zerobrane could find luarocks modules_
+
 * provide Docker container and document steps
 
 ###2. Gain basic understanding of DenseCap components
