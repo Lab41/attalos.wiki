@@ -5,28 +5,20 @@ _*Can replace DenseCap w/ another approach and follow similar steps_
 * run in [zerobrane studio](http://zerobrane.com) for debugging
 * provide Docker container and document steps
 
-###2. Gain understanding of DenseCap and Torch (or Theano?)
+###2. Gain basic understanding of DenseCap components
 
-* implement CNN/RNN from scratch
-* impl. Neural Image Captions (NIC)
-* configure NIC code to compute *p( caption | image )*
+* implement CNN/RNN from scratch*
+* impl. Neural Image Captions (NIC)*
+* configure NIC code to compute *p( caption | image )* *
 
-###3. Configure DenseCap to run in retrieval mode
+_*implement in Torch or TensorFlow_
 
-* by computing *p( caption | image )* for each region proposed by localization layer
-* deliver code
+###3. Evaluate DenseCap retrieval capabilities
 
-###4. Evaluate DenseCap retrieval and localization capabilities w/ experiment
-
+* Configure Torch code to compute *p( caption | image )* for each region proposed by localization layer
 * Design experiment
 * ingest test data
 * run experiment
 * interpret/document results
 
-###5. Implement in TensorFlow (?)
-
-* impl. localization layer from scratch _(this may take a while)_
-* impl. _retrieval-mode_ DenseCap 
-* deliver code
-
-###6. Extend/build on DenseCap or try a more novel approach (?)
+###4. Extend/build on DenseCap or try a more novel approach (?)
