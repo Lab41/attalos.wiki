@@ -5,7 +5,7 @@ _*Can replace DenseCap w/ another approach and follow similar steps_
 * run in [zerobrane studio](http://zerobrane.com) for debugging
 * provide Docker container and document steps
 
-###2. Gain understanding of DenseCap and Torch
+###2. Gain understanding of DenseCap and Torch (or Theano?)
 
 * implement CNN/RNN from scratch
 * impl. Neural Image Captions (NIC)
