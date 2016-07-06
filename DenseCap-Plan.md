@@ -1,25 +1,33 @@
 ###1. Run *DenseCap** 
 _*Can replace DenseCap w/ another approach and follow similar steps_
 
-* Ensure we can run stable versions of DenseCap in CPU and GPU mode
-* run in [zerobrane studio](http://zerobrane.com) for debugging | _note: had to add_  `export LUA_PATH="/usr/local/share/lua/5.2/;/usr/local/lib/"` _to_ `~/.bashrc` _file so zerobrane could find luarocks modules_
+DenseCap requires Torch and some other Lua dependencies that are all included in the Dockerfile.densecap build. As a user, you simply need to run the l41-densecap image with the appropriate volumnes mounted and ports exposed. The Makefile included in the repo provides a nice template to get started. The DenseCap dockerfile builds on an NVIDIA container so be sure to deploy on a GPU machine for the best performance. 
 
-* provide Docker container and document steps
+Once attached to the container, clone the [DenseCap repo](https://github.com/jcjohnson/densecap). The page has details on how to download a pretrained model, process images and view the output. Also see [Run DenseCap](https://github.com/Lab41/attalos/wiki/Run-DenseCap).
 
-###2. Gain basic understanding of DenseCap components
 
-* implement CNN/RNN from scratch*
-* impl. Neural Image Captions (NIC)*
-* configure NIC code to compute *p( caption | image )* *
+###2. Overview of DenseCap components
 
-_*implement in Torch or TensorFlow_
+DenseCap consists of a CNN for image feature extraction, a localization layer, a recognition network, and finally a language model for captioning. 
+
+1. CNN -- The DenseCap model utilizes VGG16 for image feature extraction. If you're familiar with VGG16, DenseCap uses the output of the layer prior to the last max pooling layer. The pretrained DenseCap model uses VGG vectors from the Caffe Model Zoo.
+2. The localization layer -- The localization layer consists of several operations for proprosing regions to include:
+	* a convolutional layer
+	* region proposals operations
+	* grid generation and sampling
+	* bilinear samplling
+The core of DenseCap's success lies in this differentiable localizaiton layer.
+3. The recognition network -- this network consists of 2 fully connected layers with relu activation layers and produces the region codes.
+4. The language model -- the language model tags each object with a caption or label depending on the training data target. DenseCap uses short captions whereas Lab41 is currently targeting object tags. Lab41 made no architectural model changes. 
+
 
 ###3. Evaluate DenseCap retrieval capabilities
 
-* Configure Torch code to compute *p( caption | image )* for each region proposed by localization layer
-* Design experiment
-* ingest test data
-* run experiment
-* interpret/document results
+* Configure DenseCap to compute *p( object | image )* for each region proposal
+* Extract [NUS-WIDE](http://lms.comp.nus.edu.sg/research/NUS-WIDE.htm) features and design experiment to retrieve images given a query 
+	* DenseCap image retrieval experiement: "We use 1000 random images from the VG test set for this experiment. We generate 100 test queries by repeatedly sampling four random captions from some image and then expect the model to correct the source image for each query"
+	* L41 image retrieval experiment: 
+		1. Extract DenseCap features for a new set of tagged images
+		2. Construct a small network to predict tags and evaluate using prediction-ground truth overlap and/or distance to target word vector cluster. 
 
 ###4. Extend/build on DenseCap or try a more novel approach (?)
