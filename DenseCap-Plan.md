@@ -20,8 +20,11 @@ The core of DenseCap's success lies in this differentiable localizaiton layer.
 3. The recognition network -- this network consists of 2 fully connected layers with relu activation layers and produces the region codes.
 4. The language model -- the language model tags each object with a caption or label depending on the training data target. DenseCap uses short captions whereas Lab41 is currently targeting object tags. Lab41 made no architectural model changes. 
 
+###3. Object Feature Extraction
 
-###3. Evaluate DenseCap retrieval capabilities
+To better align with other models in the challenge, the Attalos Team needs the localized features produced by the model. The first attempt to achieve this was to train a new DenseCap model on VG objects. Objects provide the more targeted segmentation the team is after. With the new model, the team needs to extract the DenseCap features for all of VG objects (in progess as of 7 July). The ideal solution (see number 5 below) would be to reconfigure DenseCap to produce object bounding boxes and classification using a more simple SoftMax classifier. 
+
+###4. Evaluate DenseCap retrieval capabilities
 
 * Configure DenseCap to compute *p( object | image )* for each region proposal
 * Extract [NUS-WIDE](http://lms.comp.nus.edu.sg/research/NUS-WIDE.htm) features and design experiment to retrieve images given a query 
@@ -30,4 +33,6 @@ The core of DenseCap's success lies in this differentiable localizaiton layer.
 		1. Extract DenseCap features for a new set of tagged images
 		2. Construct a small network to predict tags and evaluate using prediction-ground truth overlap and/or distance to target word vector cluster. 
 
-###4. Extend/build on DenseCap or try a more novel approach (?)
+###5. Extend/build on DenseCap or try a more novel approach (?)
+
+* Remove the LSTM layer and replace with a simple SoftMax classifier. This will allow the attalos team to incorporate other text embedding methods. There are a lot of hooks in DenseCap for captioning -- it's not simply a few lines to add an LSTM. There is some preprocessing to incorporate start and end tokens. It it likely that a new Classifier class is required to return the neccessary outputs to make the model run smoothly. 
