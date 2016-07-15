@@ -8,6 +8,9 @@ Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` in
 
 After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook, `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
 
+![Untagged image before running SSD](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/images/SSD_hoops_untagged.png)
+
+![Tagged image after running SSD with 0.6 confidence](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/images/SSD_hoops_tagged.png)
 
 
 # Drawing a Caffe Network
