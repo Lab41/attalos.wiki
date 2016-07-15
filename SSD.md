@@ -1,6 +1,6 @@
 # Single Shot MultiBox Detector
 
-[Single Shot MultiBox Detector](http://arxiv.org/abs/1512.02325) (SSD) is a fast object detection method that uses a deep neural network. The network produces thousands of predictions at various scales and aspect ratios before performing non-maximum suppression, resulting in a handful of final tags. The following page provides some links to help in setting up and understanding SSD.
+[Single Shot MultiBox Detector](http://arxiv.org/abs/1512.02325) (SSD) is a fast method for detecting objects in images using a deep neural network. The network produces thousands of predictions at various scales and aspect ratios before performing non-maximum suppression, resulting in a handful of final tags. The following page provides some links to help in setting up and understanding SSD.
 
 # Set Up
 
