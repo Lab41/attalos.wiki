@@ -1,3 +1,7 @@
+# Single Shot MultiBox Detector
+
+[Single Shot MultiBox Detector](http://arxiv.org/abs/1512.02325) (SSD) is an object detection method that uses a deep neural network. The network produces thousands of predictions at various scales and aspect ratios before performing non-maximum suppression, resulting in a handful of final tags. The following page provides some links to help in setting up and understanding SSD.
+
 # SSD Set Up
 
 Follow the instructions from Wei Liu's [SSD Github page](https://github.com/weiliu89/caffe/tree/ssd) to install the necessary packages, prepare the data, and train/evaluate caffe models. This page also contains links to models trained on VOC0712, MSCOCO, and ILSVRC2015.
@@ -29,7 +33,13 @@ SSD attempts to find objects of various sizes and scales using multiple layers, 
 
 # SSD Layer/Label/Shape Statistics for VOC0712
 
-We can also look at which layers produce high confidence predictions for various inputs. The Python notebook below runs each image through the network, and produces a couple heat maps for Layer vs Label and Layer vs Object Size. Not surprisingly, earlier layers produce predictions for smaller objects. It also appears as though some layers respond more strongly to different object types. However, the relation between object type and size in each image has not been explored.
+We can also look at which layers produce high confidence predictions for various inputs. The Python notebook below runs each image through the network, and produces a couple heat maps for Layer vs Label and Layer vs Object Size. Not surprisingly, earlier layers produce predictions for smaller objects. 
+
+![SSD Layer vs Area](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/images/Layers_vs_Area.png)
+
+It also appears as though some layers respond more strongly to different object types. However, the relation between object type and size in each image has not been explored.
+
+![SSD Layer vs Label](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/images/SSD_Layers_vs_Tags.png)
 
 # Parsing an SSD LMDB File
 
