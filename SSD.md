@@ -35,7 +35,7 @@ In order to use `draw_net.py`, I had to first install both pydot and graphviz.
 
 # Tracking down layer responsible for object detections
 
-SSD attempts to find objects of various sizes and scales using multiple layers, each detecting objects at different scales. After feeding an image through the network, it is not immediately clear which layer was responsible for a high confidence collect. In order to solve this problem, [this Python notebook](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/Find_SSD_Detection_Layer.ipynb) feeds an image forward through the model, then traces back to find the specific layer responsible for any high confidence detection. This "high confidence" threshold is tunable, but the network filters down to the top 200 detections after performing non-maximum suppression.
+SSD attempts to find objects of various sizes and scales using multiple layers, each detecting different objects. After feeding an image through the network, it is not immediately clear which layer is responsible for a high confidence detection. In order to solve this problem, [this Python notebook](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/Find_SSD_Detection_Layer.ipynb) feeds an image forward through the model, then traces back to find the specific layer and features responsible for any high confidence detection. This "high confidence" threshold is tunable, but the network filters down to the top 200 detections after performing non-maximum suppression.
 
 # SSD Layer/Label/Shape Statistics for VOC0712
 
