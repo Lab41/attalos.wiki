@@ -10,7 +10,7 @@ Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` in
 
 # Using a Trained SSD Model
 
-After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook, `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
+After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook found in `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
 
 ![Untagged image before running SSD](https://github.com/Lab41/attalos/blob/spizler-ssd/analysis/ssd/images/SSD_hoops_untagged.png)
 
@@ -26,6 +26,12 @@ I found it very helpful to have a graphical representation of SSD's network. Luc
 The SSD models are too large to display here, but another model from Christopher's blog is shown below.
 
 ![VGG Model](http://christopher5106.github.io/img/caffenet_model.png)
+
+In order to use `draw_net.py`, I had to first install both pydot and graphviz.
+
+`conda install pydot`
+
+`conda install graphviz`
 
 # Tracking down layer responsible for object detections
 
@@ -43,4 +49,4 @@ It also appears as though some layers respond more strongly to different object 
 
 # Parsing an SSD LMDB File
 
-The following Python notebook parses an SSD training or testing LMDB file to pull out images by index, along with associated tagged objects with bounding boxes.
+The following Python notebook parses an SSD training or testing LMDB file to pull out images by index, along with associated tagged objects and their bounding boxes.
