@@ -1,8 +1,8 @@
 # Single Shot MultiBox Detector
 
-[Single Shot MultiBox Detector](http://arxiv.org/abs/1512.02325) (SSD) is an object detection method that uses a deep neural network. The network produces thousands of predictions at various scales and aspect ratios before performing non-maximum suppression, resulting in a handful of final tags. The following page provides some links to help in setting up and understanding SSD.
+[Single Shot MultiBox Detector](http://arxiv.org/abs/1512.02325) (SSD) is a fast object detection method that uses a deep neural network. The network produces thousands of predictions at various scales and aspect ratios before performing non-maximum suppression, resulting in a handful of final tags. The following page provides some links to help in setting up and understanding SSD.
 
-# SSD Set Up
+# Set Up
 
 Follow the instructions from Wei Liu's [SSD Github page](https://github.com/weiliu89/caffe/tree/ssd) to install the necessary packages, prepare the data, and train/evaluate caffe models. This page also contains links to models trained on VOC0712, MSCOCO, and ILSVRC2015.
 
@@ -43,4 +43,4 @@ It also appears as though some layers respond more strongly to different object 
 
 # Parsing an SSD LMDB File
 
-At one point I decided I needed to parse an LMDB file to get truth labels for each object. 
+The following Python notebook parses an SSD training or testing LMDB file to pull out images by index, along with associated tagged objects with bounding boxes.
