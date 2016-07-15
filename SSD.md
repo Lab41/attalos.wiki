@@ -20,6 +20,8 @@ The SSD models are too large to display here, but another model from Christopher
 
 # Tracking down layer responsible for object detections
 
+SSD attempts to find objects of various sizes and scales using multiple layers, each detecting objects at different scales. After feeding an image through the network, it is not immediately clear which layer was responsible for a high confidence collect. In order to solve this problem, the following Python notebook feeds an image forward through the model, then traces back to find the specific layer responsible for any high confidence detection. This "high confidence" threshold is tunable, but the network filters down to the top 200 detections after performing non-maximum suppression.
+
 # SSD Layer/Label/Shape Statistics for VOC0712
 
 # Parsing an SSD LMDB File
