@@ -8,6 +8,8 @@ Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` in
 
 After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook, `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
 
+
+
 # Drawing a Caffe Network
 
 I found it very helpful to have a graphical representation of SSD's network. Luckily, I found [Christopher Bourez's blog](http://christopher5106.github.io/deep/learning/2015/09/04/Deep-learning-tutorial-on-Caffe-Technology.html) which includes a nice tutorial on Caffe. To draw the network, from the command line enter 
