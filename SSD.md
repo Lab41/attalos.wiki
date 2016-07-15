@@ -24,4 +24,8 @@ SSD attempts to find objects of various sizes and scales using multiple layers, 
 
 # SSD Layer/Label/Shape Statistics for VOC0712
 
+We can also look at which layers produce high confidence predictions for various inputs. The Python notebook below runs each image through the network, and produces a couple heat maps for Layer vs Label and Layer vs Object Size. Not surprisingly, earlier layers produce predictions for smaller objects. It also appears as though some layers respond more strongly to different object types. However, the relation between object type and size in each image has not been explored.
+
 # Parsing an SSD LMDB File
+
+At one point I decided I needed to parse an LMDB file to get truth labels for each object. 
