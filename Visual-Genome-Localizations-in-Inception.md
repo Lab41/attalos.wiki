@@ -24,4 +24,4 @@ We see that sometimes the inception model is bad, for instance on this small ima
 
 And even other times, inception fails because people fail:  
 ![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/bad_input.png)  
-That region is tagged as `street`, which clearly is not the most salient feature in that image.
+That region is tagged as `street`, which clearly is not the most salient feature in that image, though there is a `parking meter` in the scene.
