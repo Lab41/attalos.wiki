@@ -12,9 +12,9 @@ Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` in
 
 After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook found in `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
 
-![Untagged image before running SSD](https://github.com/Lab41/attalos/tree/master/analysis/ssd/images/SSD_hoops_untagged.png)
+![Untagged image before running SSD](https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_hoops_untagged.png)
 
-![Tagged image after running SSD with 0.6 confidence](https://github.com/Lab41/attalos/tree/master/analysis/ssd/images/SSD_hoops_tagged.png)
+![Tagged image after running SSD with 0.6 confidence](https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_hoops_tagged.png)
 
 
 # Drawing a Caffe Network
@@ -41,11 +41,11 @@ SSD attempts to find objects of various sizes and scales using multiple layers, 
 
 We can also look at which layers produce high confidence predictions for various inputs. [This Python notebook](https://github.com/Lab41/attalos/tree/master/analysis/ssd/SSD_Layer_statistics.ipynb) runs each image through the network, and produces a couple heat maps for Layer vs Label and Layer vs Object Size. Not surprisingly, earlier layers produce predictions for smaller objects. 
 
-![SSD Layer vs Area](https://github.com/Lab41/attalos/tree/master/analysis/ssd/images/Layers_vs_Area.png)
+![SSD Layer vs Area](https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/Layers_vs_Area.png)
 
 It also appears as though some layers respond more strongly to different object types. However, the relation between object type and size in each image has not been explored.
 
-![SSD Layer vs Label](https://github.com/Lab41/attalos/tree/master/analysis/ssd/images/SSD_Layers_vs_Tags.png)
+![SSD Layer vs Label](https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_Layers_vs_Tags.png)
 
 # Parsing an SSD LMDB File
 
