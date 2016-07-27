@@ -15,13 +15,13 @@ Well the results are not that promising. It's hard to give statistics on the eff
 Consider [this](https://cs.stanford.edu/people/rak248/VG_100K_2/1.jpg) image from the Visual Genome dataset. 
 ![alt text](https://cs.stanford.edu/people/rak248/VG_100K_2/1.jpg).
 
-We see that sometimes the inception model works well. 
-![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/works.png)
-The Visual Genome project tagged that image as `jacket' and the inception model classifies it as `sweatshirt' which is pretty good. 
+We see that sometimes the inception model works well.  
+![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/works.png)  
+The Visual Genome project tagged that image as `jacket` and the inception model classifies it as `sweatshirt` which is pretty good. 
 
-We see that sometimes the inception model is bad, for instance on this small image:
+We see that sometimes the inception model is bad, for instance on this small image:  
 ![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/small_fails.png)
 
-And even other times, inception fails because people fail:
-![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/bad_input.png)
-That region is tagged as a street, which clearly is not the most salient feature in that image.
+And even other times, inception fails because people fail:  
+![alt text](https://github.com/dooleys/attalos/blob/master/analysis/localization/images/bad_input.png)  
+That region is tagged as `street`, which clearly is not the most salient feature in that image.
