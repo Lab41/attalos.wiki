@@ -6,7 +6,7 @@
 
 Follow the instructions from Wei Liu's [SSD Github page](https://github.com/weiliu89/caffe/tree/ssd) to install the necessary packages, prepare the data, and train/evaluate caffe models. This page also contains links to models trained on VOC0712, MSCOCO, and ILSVRC2015.
 
-Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` includes `$CAFFE_ROOT/python`. We also had to add `/opt/conda/bin/python` to the `$PYTHONPATH`.  Make sure that `$CAFFE_ROOT/python` appears first in `$PYTHONPATH`, otherwise running `./data/VOC0712/create_data.sh` will not work.  If running on a Docker container, you may need to `apt-get install -y python-numpy`, and set `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64` to get rid of CUDA errors in running SSD.  Though running `make pycaffe` is not required, it is recommended.
+Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` includes `$CAFFE_ROOT/python`. We also had to add `/opt/conda/bin/python` to the `$PYTHONPATH`.  Make sure that `$CAFFE_ROOT/python` appears first in `$PYTHONPATH`, otherwise running `./data/VOC0712/create_data.sh` will not work.  If running on a Docker container, you may need to `apt-get install -y python-numpy`, and set `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64` to get rid of CUDA errors in running SSD.  Though running `make pycaffe` is not required, it is recommended, particularly if you're having issues with creating the LMDB files (using `./data/VOC017/create_data.sh`).
 
 # Using a Trained SSD Model
 
