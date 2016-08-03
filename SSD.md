@@ -50,3 +50,6 @@ It also appears as though some layers respond more strongly to different object 
 # Parsing an SSD LMDB File
 
 [This final Python notebook](https://github.com/Lab41/attalos/tree/master/analysis/ssd/Read_SSD_LMDB.ipynb) notebook parses an SSD training or testing LMDB file to pull out images by index, along with associated tagged objects and their bounding boxes.
+
+# Testing on SSD500 with the MSCOCO dataset
+Keep in mind that the tests we've done so far have been on SSD300 for VOC0712.  The [SSD paper](https://arxiv.org/abs/1512.02325) references the architecture for MSCOCO/SSD500.
