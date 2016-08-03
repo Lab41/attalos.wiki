@@ -8,6 +8,15 @@ Follow the instructions from Wei Liu's [SSD Github page](https://github.com/weil
 
 Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` includes `$CAFFE_ROOT/python`. We also had to add `/opt/conda/bin/python` to the `$PYTHONPATH`.  Make sure that `$CAFFE_ROOT/python` appears first in `$PYTHONPATH`, otherwise running `./data/VOC0712/create_data.sh` will not work.  If running on a Docker container, you may need to `apt-get install -y python-numpy`, and set `export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda/lib64` to get rid of CUDA errors in running SSD.  Though running `make pycaffe` is not required, it is recommended, particularly if you're having issues with creating the LMDB files (using `./data/VOC017/create_data.sh`).
 
+# Comparing VOC_SSD_300 vs COCO_SSD_500
+[The paper](http://arxiv.org/abs/1512.02325) discusses using the COCO model rather than the VOC.  The two networks are vastly different, particularly past the VGG-16 layers.  Though the COCO model acquires a conv9_2 layer, average pooling still remains at the last layer of the network.  The thinking is that this adds on another 'multi-scale' feature map for detection.
+
+![VOC0712 SSD 300x300]
+(https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_300_deploy_prototext.png)
+
+![MS COCO SSD 500x500]
+(https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/ssd_coco_500_network.png)
+
 # Using a Trained SSD Model
 
 After following the steps through "Preparation," you can [run your own test images through SSD](https://github.com/weiliu89/caffe/blob/ssd/examples/ssd_detect.ipynb) using the Python notebook found in `$CAFFE_ROOT\examples\ssd_detect.ipynb`. 
