@@ -13,9 +13,11 @@ Make sure `$CAFFE_ROOT` is set to your Caffe directory and that `$PYTHONPATH` in
 
 ![VOC0712 SSD 300x300]
 (https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_300_deploy_prototext.png)
+<a href="https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/SSD_300_deploy_prototext.png" target="_blank">VOC0712 SSD 300x300</a>
 
 ![MS COCO SSD 500x500]
 (https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/ssd_coco_500_network.png)
+<a href="https://github.com/Lab41/attalos/blob/master/analysis/ssd/images/ssd_coco_500_network.png" target="_blank">COCO SSD 500x500</a>
 
 # Using a Trained SSD Model
 
