@@ -1,6 +1,6 @@
 Assumptions:
 * Using Inception Features
-* Evaluated using  
+* Evaluated using attalos.evaluation.evaluation.py
 
 |Approach|Train Dataset|Test Dataset|Precision|Recall|F1|Network Description|Epochs|
 |---|---|---|---|---|---|---|---|
