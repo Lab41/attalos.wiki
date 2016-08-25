@@ -2,13 +2,14 @@ Assumptions:
 * Using Inception Features
 * Evaluated using attalos.evaluation.evaluation.py
 
-** Dataset Codes **
+**Dataset Codes**
 
 |Code|Name|
 |---|---|
 |IA|IAPRTC-12|
 |ESP|ESP Game|
 |VG|Visual Genome|
+
 
 **Single Corpus**
 
