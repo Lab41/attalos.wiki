@@ -15,11 +15,11 @@ Assumptions:
 
 |Approach|Train|Test|Precision|Recall|F1|Network|Epochs|
 |---|---|---|---|---|---|---|---|
-|MSE|IA|IA||||||
-|Negative Sampling|IA|IA||||||
+|MSE|IA|IA|0.2568|0.1515|0.144|2048,1024,200|240|
+|Negative Sampling|IA|IA|0.3851|0.2767|0.2515|2048,1024,200|240|
 |Word Distribution Vectors|IA|IA||||||
-|MSE|ESP|ESP||||||
-|Negative Sampling|ESP|ESP||||||
+|MSE|ESP|ESP|0.3762|0.2721|0.2665|2048,1024,200|240|
+|Negative Sampling|ESP|ESP|0.3933|0.2721|.02665|2048,1024,200|240|
 |Word Distribution Vectors|ESP|ESP||||||
 |MSE|VG|VG||||||
 |Negative Sampling|VG|VG||||||
@@ -29,6 +29,6 @@ Assumptions:
 
 |Approach|Train|Test|Precision|Recall|F1|Network Description|Epochs|
 |---|---|---|---|---|---|---|---|
-|MSE|IA|ESP|0.0485|0.0463|0.0297|2048,1024,200|240|
-|Negative Sampling|IA|ESP|0.0613|0.0290|0.0216|2048,1024,200|240|
+|MSE|IA|ESP|0.0891|0.0969|0.0579|2048,1024,200|240|
+|Negative Sampling|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
 |MSE|VG|ESP||||||
