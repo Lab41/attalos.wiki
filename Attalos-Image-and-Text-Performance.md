@@ -30,5 +30,6 @@ Assumptions:
 |Approach|Train|Test|Precision|Recall|F1|Network Description|Epochs|
 |---|---|---|---|---|---|---|---|
 |MSE|IA|ESP|0.0891|0.0969|0.0579|2048,1024,200|240|
-|Negative Sampling|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
+|Negative Sampling-Fixed WV|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
+|Negative Sampling-Fixed WV + Optimized Unseen WV||||||
 |MSE|VG|ESP||||||
