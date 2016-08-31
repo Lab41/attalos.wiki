@@ -11,15 +11,18 @@ Assumptions:
 |VG|Visual Genome|
 
 
+
 **Single Corpus**
 
 |Approach|Train|Test|Precision|Recall|F1|Network|Epochs|
 |---|---|---|---|---|---|---|---|
 |MSE|IA|IA|0.2568|0.1515|0.144|2048,1024,200|240|
 |Negative Sampling|IA|IA|0.3851|0.2767|0.2515|2048,1024,200|240|
+|Fast Zero Tag|IA|IA||||||
 |Word Distribution Vectors|IA|IA||||||
 |MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
-|Negative Sampling|ESP|ESP|0.3933|0.2721|.02665|2048,1024,200|240|
+|Negative Sampling|ESP|ESP|0.3933|0.2721|.2665|2048,1024,200|240|
+|Fast Zero Tag|ESP|ESP|0.266|0.197|0.186|2048,2048,200|80|
 |Word Distribution Vectors|ESP|ESP||||||
 |MSE|VG|VG||||||
 |Negative Sampling|VG|VG||||||
@@ -33,4 +36,5 @@ Assumptions:
 |Negative Sampling-Fixed WV|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
 |NegSamp-FixWV/OptUnseenWV||||||
 |NegSamp-OptWV|IA|ESP|0.1256|0.9195|0.1062|4096,2048|5k,noBN|
+|Fast Zero Tag|IA|ESP||||||
 |MSE|VG|ESP||||||
