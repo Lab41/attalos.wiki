@@ -22,6 +22,7 @@ Assumptions:
 |Word Distribution Vectors|IA|IA||||||
 |MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
 |Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
+|Fast Zero Tag|ESP|ESP|0.4017|0.2047|0.2437|2048,1024,200|240|
 |Fast Zero Tag|ESP|ESP|0.4534|0.1897|0.2336|2048,1024,200|120|
 |Word Distribution Vectors|ESP|ESP||||||
 |MSE|VG|VG||||||
