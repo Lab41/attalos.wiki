@@ -37,5 +37,5 @@ Assumptions:
 |NegSamp-FixWV/OptUnseenWV||||||
 |NegSamp-OptWV|IA|ESP|0.1256|0.9195|0.1062|4096,2048|5k,noBN|
 |Fast Zero Tag|IA|ESP|0.0598|0.0670|0.0479|2048,1024,200|240|
-
+|Negative Sampling|VG|ESP|0.1381|0.1097|0.0791|2048,1024,200|240|
 |MSE|VG|ESP||||||
