@@ -23,10 +23,10 @@ Assumptions:
 |MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
 |Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
 |Fast Zero Tag|ESP|ESP|0.4017|0.2047|0.2437|2048,1024,200|240|
-|Fast Zero Tag|ESP|ESP|0.4534|0.1897|0.2336|2048,1024,200|120|
 |Word Distribution Vectors|ESP|ESP||||||
 |MSE|VG|VG||||||
 |Negative Sampling|VG|VG||||||
+|Fast Zero Tag|VG|VG||||||
 |Word Distribution Vectors|VG|VG||||||
 
 **Multi Corpus**
@@ -37,6 +37,7 @@ Assumptions:
 |Negative Sampling-Fixed WV|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
 |NegSamp-FixWV/OptUnseenWV||||||
 |NegSamp-OptWV|IA|ESP|0.1256|0.9195|0.1062|4096,2048|5k,noBN|
-|Fast Zero Tag|IA|ESP|0.0598|0.0670|0.0479|2048,1024,200|240|
-|Negative Sampling|VG|ESP|0.1381|0.1097|0.0791|2048,1024,200|240|
+|Fast Zero Tag|IA|ESP|0.0641|0.0764|0.0501|2048,1024,200|240|
 |MSE|VG|ESP||||||
+|Negative Sampling|VG|ESP|0.1381|0.1097|0.0791|2048,1024,200|240|
+|Fast Zero Tag|VG|ESP|0.0812|0.0854|0.0631|2048,1024,200|240|
