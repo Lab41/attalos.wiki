@@ -17,10 +17,12 @@ Assumptions:
 |Approach|Train|Test|Precision|Recall|F1|Network|Epochs|
 |---|---|---|---|---|---|---|---|
 |MSE|IA|IA|0.2568|0.1515|0.144|2048,1024,200|240|
-|Negative Sampling|IA|IA|0.3851|0.2767|0.2515|2048,1024,200|240|
+|Negative Sampling...Cannot Reproduce? |IA|IA|0.3851|0.2767|0.2515|2048,1024,200|240|
+|Negative Sampling|IA|IA|0.282|0.216|0.163|2048,1024,200|240|
 |Fast Zero Tag|IA|IA|0.2708|0.2119|0.2165|2048,1024,200|240|
 |Word Distribution Vectors|IA|IA||||||
 |MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
+|Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
 |Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
 |Fast Zero Tag|ESP|ESP|0.4017|0.2047|0.2437|2048,1024,200|240|
 |Word Distribution Vectors|ESP|ESP||||||
