@@ -21,7 +21,7 @@ Assumptions:
 |Negative Sampling - Fixed |IA|IA|0.282|0.216|0.163|2048,1024,200|240|
 |Negative Sampling - JointOpt |IA|IA|0.4120|0.28995|0.340209|2048,1024,200|240|
 |Fast Zero Tag|IA|IA|0.2708|0.2119|0.2165|2048,1024,200|240|
-|Word Distribution Vectors|IA|IA||||||
+|Word Distribution Vectors|IA|IA|0.4644|0.3081|0.3455|2048,1168,1168,1168|220|
 |MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
 |Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
 |Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
