@@ -14,23 +14,18 @@ Assumptions:
 
 **Single Corpus**
 
-|Approach|Train|Test|Precision|Recall|F1|Network|Epochs|
-|---|---|---|---|---|---|---|---|
-|MSE|IA|IA|0.2568|0.1515|0.144|2048,1024,200|240|
-|Negative Sampling - Fixed |IA|IA|0.3851|0.2767|0.2515|2048,1024,200|240|
-|Negative Sampling - Fixed |IA|IA|0.282|0.216|0.163|2048,1024,200|240|
-|Negative Sampling - JointOpt |IA|IA|0.4120|0.28995|0.340209|2048,1024,200|240|
-|Fast Zero Tag|IA|IA|0.2708|0.2119|0.2165|2048,1024,200|240|
-|Word Distribution Vectors|IA|IA|0.4644|0.3081|0.3455|2048,1168,1168,1168|220|
-|MSE|ESP|ESP|0.3762|0.1967|0.2186|2048,1024,200|240|
-|Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
-|Negative Sampling|ESP|ESP|0.3933|0.2721|0.2665|2048,1024,200|240|
-|Fast Zero Tag|ESP|ESP|0.4017|0.2047|0.2437|2048,1024,200|240|
-|Word Distribution Vectors|ESP|ESP||||||
-|MSE|VG|VG||||||
-|Negative Sampling|VG|VG||||||
-|Fast Zero Tag|VG|VG||||||
-|Word Distribution Vectors|VG|VG||||||
+|Approach|Train|Test|wordvecs|Precision|Recall|F1|Network|Epochs|
+|---|---|---|---|---|---|---|---|---|
+|MSE|IA|IA|Glove|0.2568|0.1515|0.144|2048,1024,200|240|
+|Negative Sampling - Fixed |IA|IA|Glove|0.3851|0.2767|0.2515|2048,1024,200|240|
+|Negative Sampling - Fixed |IA|IA|w2v|0.282|0.216|0.163|2048,1024,200|240|
+|Negative Sampling - JointOpt |IA|IA||0.4120|0.28995|0.340209|2048,1024,200|240|
+|Fast Zero Tag|IA|IA|Glove|0.2708|0.2119|0.2165|2048,1024,200|240|
+|Word Distribution Vectors|IA|IA|w2v|0.4644|0.3081|0.3455|2048,1168,1168,1168|220|
+|MSE|ESP|ESP|Glove|0.3762|0.1967|0.2186|2048,1024,200|240|
+|Negative Sampling|ESP|ESP|Glove|0.3933|0.2721|0.2665|2048,1024,200|240|
+|Fast Zero Tag|ESP|ESP|Glove|0.4017|0.2047|0.2437|2048,1024,200|240|
+|Word Distribution Vectors|ESP|ESP|||||||
 
 **Multi Corpus**
 
