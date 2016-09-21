@@ -22,6 +22,7 @@ Assumptions:
 |Negative Sampling - Fixed - Alt Samp Dist. |IA|IA|Glove|0.3851|0.2767|0.2515|2048,1024,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.3980|0.2650||200,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.4120|0.28995|0.340209|2048,1024,200|240|
+|Negative Sampling - JointOpt |VG|VG|w2v|0.1494|0.05013|0.751|2048,1024,200|240|
 |Fast Zero Tag|IA|IA|Glove|0.2708|0.2119|0.2165|2048,1024,200|240|
 |Word Distribution Vectors|IA|IA|w2v|0.4644|0.3081|0.3455|2048,1168,1168,1168|220|
 |MSE|ESP|ESP|Glove|0.3762|0.1967|0.2186|2048,1024,200|240|
