@@ -36,7 +36,7 @@ Assumptions:
 |Approach|Train|Test|Precision|Recall|F1|Network Description|Epochs|
 |---|---|---|---|---|---|---|---|
 |MSE|IA|ESP|0.0891|0.0969|0.0579|2048,1024,200|240|
-|Negative Sampling-Fixed|IA|ESP|0.|0.|0.|2048,1024,200|240|
+|Negative Sampling-Fixed|IA|ESP|0.1008|0.0501|0.0359|2048,1024,200|240|
 |NegSamp-FixWV/OptUnseenWV||||||
 |NegSamp-OptWV|IA|ESP|0.1256|0.9195|0.1062|4096,2048|5k,noBN|
 |Fast Zero Tag|IA|ESP|0.0641|0.0764|0.0501|2048,1024,200|240|
