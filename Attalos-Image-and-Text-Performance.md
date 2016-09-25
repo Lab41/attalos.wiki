@@ -22,6 +22,7 @@ Assumptions:
 |Negative Sampling - Fixed - Alt Samp Dist. |IA|IA|Glove|0.3851|0.2767|0.2515|2048,1024,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.3980|0.2650||200,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.4120|0.28995|0.340209|2048,1024,200|240|
+|Negative Sampling - Fixed |VG|VG|w2v|0.04567|0.02462|0.01552|2048,1024,200|240|
 |Negative Sampling - JointOpt |VG|VG|w2v|0.1494|0.05013|0.751|2048,1024,200|240|
 |DenseCap |VG|VG|w2v|0.133|0.149|0.140|1-Hot|
 |Fast Zero Tag|IA|IA|Glove|0.2708|0.2119|0.2165|2048,1024,200|240|
