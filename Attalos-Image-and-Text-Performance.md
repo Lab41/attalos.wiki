@@ -18,8 +18,7 @@ Assumptions:
 |---|---|---|---|---|---|---|---|---|
 |MSE|IA|IA|Glove|0.2568|0.1515|0.144|2048,1024,200|240|
 |Negative Sampling - Fixed |IA|IA|w2v|0.282|0.216|0.163|2048,1024,200|240|
-|Negative Sampling - Fixed - Alt Samp Dist. |IA|IA|Glove|0.3851|0.2767|0.2515|2048,1024,200|240|
-|Negative Sampling - Fixed - Alt Samp Dist. |IA|IA|Glove|0.3851|0.2767|0.2515|2048,1024,200|240|
+|Negative Sampling - Fixed |IA|IA|Glove|0.3077|0.3486|0.3269|2048,1024,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.3980|0.2650||200,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.4120|0.28995|0.340209|2048,1024,200|240|
 |Negative Sampling - Fixed |VG|VG|w2v|0.04567|0.02462|0.01552|2048,1024,200|240|
