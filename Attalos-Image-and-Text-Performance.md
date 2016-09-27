@@ -16,7 +16,7 @@ Assumptions:
 
 |Approach|Train|Test|wordvecs|Precision|Recall|F1|Network|Epochs|
 |---|---|---|---|---|---|---|---|---|
-|MSE|IA|IA|Glove|0.2568|0.1515|0.144|2048,1024,200|240|
+|MSE|IA|IA|Glove|0.2131|0.1306|0.1619|2048,1024,200|240|
 |Negative Sampling - Fixed |IA|IA|w2v|0.282|0.216|0.163|2048,1024,200|240|
 |Negative Sampling - Fixed |IA|IA|Glove|0.3077|0.3486|0.3269|2048,1024,200|240|
 |Negative Sampling - JointOpt |IA|IA|w2v|0.3980|0.2650||200,200|240|
