@@ -20,5 +20,5 @@ Assumptions:
 |NegSamp-Fixed|IA|IA|w2v|0.282|0.216|0.163|2048,1024|240|scale_words=0.1|
 |NegSamp-Optim|IA|ESP|w2v|0.282|0.216|0.163|2048,1024|240|scale_words=0.1|
 |NegSamp-Fixed|VG|VG|w2v|0.282|0.216|0.163|2048,1024|240|scale_words=0.1|
-|NegSamp-Optim|VG|ESP|w2v|0.282|0.216|0.163|2048,1024|240|scale_words=0.1
+|NegSamp-Optim|VG|ESP|w2v|0.282|0.216|0.163|2048,1024|240|scale_words=0.1|
 
